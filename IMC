@@ -1,0 +1,6 @@
+print('IMC')
+peso=int(input('informe seu peso:'))
+altura=int(input('informe a sua altura :'))
+altura2=altura*altura
+# resultado=peso/altura2
+print(f'O imc é:{resultado}')
